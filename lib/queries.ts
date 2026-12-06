@@ -10,6 +10,7 @@ export const MUSCLE_GROUPS: { id: MuscleGroup; label: string }[] = [
   { id: "biceps", label: "Biceps" },
   { id: "triceps", label: "Triceps" },
   { id: "cardio", label: "Cardio" },
+  { id: "rowing", label: "Rowing" },
 ];
 
 export const FRESHNESS_WINDOW_DAYS = 14;
