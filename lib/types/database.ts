@@ -101,6 +101,7 @@ export type Database = {
         | "cardio"
         | "biceps"
         | "triceps"
+        | "rowing"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -240,6 +241,7 @@ export const Constants = {
         "cardio",
         "biceps",
         "triceps",
+        "rowing",
       ],
     },
   },
